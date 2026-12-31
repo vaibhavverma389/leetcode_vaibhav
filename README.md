@@ -669,4 +669,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/vaibhavverma389/leetcode_vaibhav/tree/master/0052-n-queens-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/vaibhavverma389/leetcode_vaibhav/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
